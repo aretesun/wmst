@@ -1,0 +1,5 @@
+{
+  "name": "어떤 약 먹어? (AI 약 정보)",
+  "description": "An AI-powered assistant that provides information about over-the-counter medications in South Korea based on user-described symptoms. This application is for informational purposes only and does not provide medical advice.",
+  "requestFramePermissions": []
+}
